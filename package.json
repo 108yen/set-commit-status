@@ -26,12 +26,7 @@
   ],
   "author": "108yen",
   "license": "MIT",
-  "packageManager": "pnpm@10.34.10",
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "lefthook"
-    ]
-  },
+  "packageManager": "pnpm@12.29.0",
   "dependencies": {
     "@actions/core": "^1.11.1",
     "@actions/github": "^6.0.0",
