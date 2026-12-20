@@ -1,7 +1,9 @@
 import { fixupPluginRules } from "@eslint/compat"
 import eslint from "@eslint/js"
 import pluginImport from "eslint-plugin-import"
-import perfectionist from "eslint-plugin-perfectionist"
+import perfectionist, {
+  configs as perfectionistConfigs,
+} from "eslint-plugin-perfectionist"
 import pluginUnusedImports from "eslint-plugin-unused-imports"
 import globals from "globals"
 import {
@@ -170,7 +172,7 @@ const sortTSESConfig = {
   plugins: {
     perfectionist,
   },
-  rules: perfectionist.configs["recommended-natural"].rules,
+  rules: perfectionistConfigs["recommended-natural"].rules,
 }
 
 export default tseslintConfig(
