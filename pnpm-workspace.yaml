@@ -15,3 +15,17 @@ minimumReleaseAgeExclude:
   - ignore@7.0.18
   - minimatch@11.0.18
   - rollup@4.71.1
+  - "@cacheable/memory@2.2.2"
+  - "@cacheable/utils@2.5.2"
+  - "@devframes/agentic@1.5.0"
+  - "@modelcontextprotocol/client@2.6.0"
+  - "@modelcontextprotocol/core@2.6.0"
+  - "@modelcontextprotocol/server@2.6.0"
+  - ansis@4.6.0
+  - cacheable@2.6.0
+  - devframe@1.5.0
+  - file-entry-cache@11.1.7
+  - flat-cache@6.1.25
+  - h3@2.1.2
+  - qified@0.13.4
+  - srvx@1.0.11
