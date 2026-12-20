@@ -2,10 +2,11 @@ node_modules
 
 # cache
 .cspellcache
-.eslintcache
 
 # build
 dist
 
 # vitest
 coverage
+# ncc intermediate
+.ncc-tmp

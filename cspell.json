@@ -1,3 +1,12 @@
 {
-  "words": ["commitlint", "lefthook", "TSES", "Vitest"]
+  "words": [
+    "commitlint",
+    "lefthook",
+    "nonconstructor",
+    "nonoctal",
+    "oxfmt",
+    "oxlint",
+    "Vitest"
+  ],
+  "ignorePaths": ["node_modules", "dist", "CHANGELOG.md"]
 }

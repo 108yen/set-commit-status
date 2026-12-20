@@ -8,18 +8,18 @@ pre-commit:
       run: |
         pnpm cspell "{staged_files}" --cache
 
-    prettier:
+    oxfmt:
       priority: 2
       glob: "*.{js,cjs,mjs,jsx,ts,cts,mts,tsx,yml,yaml,md,mdx,json,html,css}"
       run: |
-        pnpm prettier "{staged_files}" --write
+        pnpm oxfmt "{staged_files}"
       stage_fixed: true
 
     lint:
       priority: 3
       glob: "*.{js,cjs,mjs,jsx,ts,cts,mts,tsx}"
       run: |
-        pnpm eslint "{staged_files}" --max-warnings=0 --fix --cache
+        pnpm oxlint "{staged_files}" --type-aware --deny-warnings --fix
       stage_fixed: true
 
 commit-msg:

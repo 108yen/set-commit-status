@@ -13,10 +13,15 @@ export function isCommitState(value: any): value is CommitState {
 }
 
 export function setupOctokit(githubToken: string) {
-  return new (GitHub.plugin(throttling))(
+  return new (GitHub.plugin(throttling as any))(
     getOctokitOptions(githubToken, {
       throttle: {
-        onRateLimit: (retryAfter, options: any, octokit, retryCount) => {
+        onRateLimit: (
+          retryAfter: number,
+          options: any,
+          octokit: any,
+          retryCount: number,
+        ) => {
           core.warning(
             `Request quota exhausted for request ${options.method} ${options.url}`,
           )
@@ -27,10 +32,10 @@ export function setupOctokit(githubToken: string) {
           }
         },
         onSecondaryRateLimit: (
-          retryAfter,
+          retryAfter: number,
           options: any,
-          octokit,
-          retryCount,
+          octokit: any,
+          retryCount: number,
         ) => {
           core.warning(
             `SecondaryRateLimit detected for request ${options.method} ${options.url}`,
