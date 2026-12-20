@@ -27,8 +27,8 @@
       "matchDepTypes": ["devDependencies"]
     },
     {
-      "groupName": "eslint",
-      "matchPackageNames": ["/eslint/"]
+      "groupName": "oxlint/oxfmt",
+      "matchPackageNames": ["/(eslint|oxlint|oxfmt)/"]
     }
   ]
 }
