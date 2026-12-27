@@ -46,7 +46,7 @@
     "eslint-plugin-unused-imports": "^4.1.4",
     "find-packages": "^10.0.4",
     "lefthook": "^2.0.0",
-    "oxfmt": "^0.82.0",
+    "oxfmt": "^0.83.0",
     "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
     "semver": "^7.6.3",
